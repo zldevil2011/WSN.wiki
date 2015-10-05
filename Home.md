@@ -57,6 +57,12 @@ urlpatterns = patterns('',url('^welcome/', views.welcome.welcome, name='welcome'
 
 url(r'', include('app.urls')),
 
-9：python manage.py runserver 8000
+9：建立静态文件文件夹和路径配置
+   
+   settings:  STATIC_PATH = './media'
+
+   url(r'^site_media/(?P<path>.*)$', 'django.views.static.serve', {'document_root': settings.STATIC_PATH})
+
+
    
 
