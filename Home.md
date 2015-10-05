@@ -37,7 +37,26 @@
     }
 
 }
+6:配置model
 
+   在app/models中写入需要的模型属性，类似于建立数据库表的时候的形式
 
+   在app/admin.py中注册刚刚写的models
+
+7：数据库写入，执行下列操作，将model写入数据库
+
+   python manage.py makemigrations
+
+   python manage.py migrate
+ 
+   python manage.py syncdb(这一步会建立管理员账号，管理Django自带的admin)
+
+8：配置app的urls列表，并添加到wsn下面的urls中
+
+urlpatterns = patterns('',url('^welcome/', views.welcome.welcome, name='welcome')   )
+
+url(r'', include('app.urls')),
+
+9：python manage.py runserver 8000
    
 
