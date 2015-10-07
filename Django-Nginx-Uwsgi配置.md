@@ -1,8 +1,8 @@
 1：在和manage.py同一级创建django_wsgi.py文件
 
-#!/usr/bin/env python
+##!/usr/bin/env python
 
-# coding: utf-8
+## coding: utf-8
 
 import os
 
