@@ -8,8 +8,6 @@ import os
 
 import sys
 
-# 将系统的编码设置为UTF8
-
 reload(sys)
 
 sys.setdefaultencoding('utf8')
@@ -38,3 +36,4 @@ application = WSGIHandler()
 
 3：配置nginx
 
+ln -s /usr/local/lib/libpcre.so.1 /lib64
