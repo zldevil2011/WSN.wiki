@@ -74,7 +74,6 @@ application = WSGIHandler()
 Error）。
 
 5：启动Nginx时，可能会报错（error while loading shared libraries: libpcre.so.1: cannot open shared object file: No 
-
 such file or directory），需要执行下面的软链操作：
 
 ln -s /usr/local/lib/libpcre.so.1 /lib64
