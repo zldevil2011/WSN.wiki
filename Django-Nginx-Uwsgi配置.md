@@ -36,4 +36,38 @@ application = WSGIHandler()
 
 3：配置nginx
 
+在conf/nginx.conf中配置对应的django的服务
+
+   server{
+
+        listen 8070;
+
+        server_name 127.0.0.1;
+
+        access_log /home/devil/django/wsn/logs/access.log;
+
+        error_log /home/devil/django/wsn/logs/error.log;
+
+        location /{
+
+            include uwsgi_params;
+
+            uwsgi_pass 127.0.0.1:8077;
+
+        }
+        location /favicon.ico{
+
+            root /home/devil/django/wsn/WSN/wsn/media/images;
+
+        }
+
+        location /static/{
+
+            root /home/devil/django/wsn/WSN/wsn;
+
+        }
+
+    }
+
+
 ln -s /usr/local/lib/libpcre.so.1 /lib64
