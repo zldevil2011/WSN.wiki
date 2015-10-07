@@ -69,5 +69,12 @@ application = WSGIHandler()
 
     }
 
+4：需要注意，开启虚拟环境后，使用当前用户启动Django项目，我是用root开启的，所以一直报500错误（页面显示就Internal Server 
+
+Error）。
+
+5：启动Nginx时，可能会报错（error while loading shared libraries: libpcre.so.1: cannot open shared object file: No 
+
+such file or directory），需要执行下面的软链操作：
 
 ln -s /usr/local/lib/libpcre.so.1 /lib64
