@@ -77,3 +77,5 @@ Error）。
 such file or directory），需要执行下面的软链操作：
 
 ln -s /usr/local/lib/libpcre.so.1 /lib64
+
+（OR ln -s /usr/local/lib/libpcre.so.1 /usr/lib/libpcre.so.1）
